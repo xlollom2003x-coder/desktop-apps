@@ -1,0 +1,40 @@
+name: Richiesta di prova o licenza
+description: Chiedi una prova, una licenza o un'informazione (trial or licence request)
+title: "Richiesta: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Questo modulo è pubblico. Per prezzi, dati personali o codice del PC scrivi a xlollom2003x@gmail.com.
+  - type: dropdown
+    id: programma
+    attributes:
+      label: Programma
+      options:
+        - Video Scanner PRO
+        - FileZipperByDate
+        - DeskPlacer
+        - Context Sentinel
+        - MC Monitor
+    validations:
+      required: true
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Di cosa hai bisogno?
+      options:
+        - Prova di 14 giorni
+        - Licenza
+        - Una domanda
+    validations:
+      required: true
+  - type: input
+    id: sistema
+    attributes:
+      label: Versione di Windows
+      placeholder: Windows 11
+  - type: textarea
+    id: note
+    attributes:
+      label: Note
+      description: Niente dati personali, per favore. Questa pagina è pubblica.
