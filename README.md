@@ -2,7 +2,7 @@
 
 Cinque programmi per Windows, con licenza. Ognuno si prova per 14 giorni.
 
-**English:** five licensed Windows programs. MC Monitor is in English and Italian; the other four have an Italian interface. To ask for a trial or a licence, open a [request](https://github.com/xlollom2003x-coder/desktop-apps/issues/new?template=richiesta.yml) or write to xlollom2003x@gmail.com.
+**English:** five licensed Windows programs. MC Monitor Server and Desktop are in English and Italian; the other four programs have an Italian interface. To ask for a trial or a licence, open a [request](https://github.com/xlollom2003x-coder/desktop-apps/issues/new?template=richiesta.yml) or write to xlollom2003x@gmail.com.
 
 | Programma | A cosa serve | Versione |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ Le immagini usano dati inventati. Il codice sorgente non è pubblico.
 
 Controlla una raccolta di video e segnala i file rovinati prima che ti servano.
 
-- Tre livelli di controllo: rapido, standard e completo.
+- Tre livelli di controllo: rapido, standard e profondo.
 - Trova i duplicati e i buchi nelle sequenze di episodi.
 - Può spostare i file corrotti o duplicati in una cartella di quarantena.
 - Esporta il risultato in HTML, CSV o JSON.
